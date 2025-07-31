@@ -1,0 +1,3 @@
+C:/Users/stj.bdede/Desktop/Dependency/DependencyProject/out/build/x64-debug/CMakeFiles/DependencyProject.dir
+C:/Users/stj.bdede/Desktop/Dependency/DependencyProject/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/stj.bdede/Desktop/Dependency/DependencyProject/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
