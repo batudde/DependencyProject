@@ -1,0 +1,10 @@
+^C:\USERS\STJ.BDEDE\DESKTOP\DEPENDENCY\DEPENDENCYPROJECT\BUILD\CMAKEFILES\5F3AEDC50CE43DF05DA1F30F27B84F64\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/stj.bdede/Desktop/Dependency/DependencyProject -BC:/Users/stj.bdede/Desktop/Dependency/DependencyProject/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/stj.bdede/Desktop/Dependency/DependencyProject/build/DependencyProject.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -14,9 +14,8 @@
 		"commands" : 
 		[
 			"add_executable",
-			"link_directories",
 			"target_link_libraries",
-			"include_directories"
+			"target_include_directories"
 		],
 		"files" : 
 		[
@@ -30,25 +29,19 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 26,
+				"line" : 11,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 19,
+				"line" : 20,
 				"parent" : 0
 			},
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 29,
-				"parent" : 0
-			},
-			{
-				"command" : 3,
-				"file" : 0,
-				"line" : 12,
+				"line" : 13,
 				"parent" : 0
 			}
 		]
@@ -65,15 +58,15 @@
 			"includes" : 
 			[
 				{
-					"backtrace" : 4,
+					"backtrace" : 3,
 					"path" : "C:/TeamCity/buildAgent/work/b39e65bf02e262d3/build/AppLib/include"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 3,
 					"path" : "C:/TeamCity/buildAgent/work/b39e65bf02e262d3/build/CoreLib/include"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 3,
 					"path" : "C:/TeamCity/buildAgent/work/b39e65bf02e262d3/build/MathLib/include"
 				}
 			],
@@ -99,32 +92,17 @@
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "-LIBPATH:C:\\TeamCity\\buildAgent\\work\\b39e65bf02e262d3\\build\\AppLib\\Release",
-				"role" : "libraryPath"
-			},
-			{
-				"backtrace" : 2,
-				"fragment" : "-LIBPATH:C:\\TeamCity\\buildAgent\\work\\b39e65bf02e262d3\\build\\CoreLib\\Release",
-				"role" : "libraryPath"
-			},
-			{
-				"backtrace" : 2,
-				"fragment" : "-LIBPATH:C:\\TeamCity\\buildAgent\\work\\b39e65bf02e262d3\\build\\MathLib\\Release",
-				"role" : "libraryPath"
-			},
-			{
-				"backtrace" : 3,
-				"fragment" : "AppLib.lib",
+				"fragment" : "C:\\TeamCity\\buildAgent\\work\\b39e65bf02e262d3\\build\\lib\\AppLib\\Release\\AppLib.lib",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
-				"fragment" : "CoreLib.lib",
+				"backtrace" : 2,
+				"fragment" : "C:\\TeamCity\\buildAgent\\work\\b39e65bf02e262d3\\build\\lib\\CoreLib\\Release\\CoreLib.lib",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 3,
-				"fragment" : "MathLib.lib",
+				"backtrace" : 2,
+				"fragment" : "C:\\TeamCity\\buildAgent\\work\\b39e65bf02e262d3\\build\\lib\\MathLib\\Release\\MathLib.lib",
 				"role" : "libraries"
 			},
 			{

@@ -1,0 +1,3 @@
+C:/Users/stj.bdede/Desktop/Dependency/DependencyProject/build/CMakeFiles/DependencyProject.dir
+C:/Users/stj.bdede/Desktop/Dependency/DependencyProject/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/stj.bdede/Desktop/Dependency/DependencyProject/build/CMakeFiles/ZERO_CHECK.dir

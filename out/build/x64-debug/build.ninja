@@ -65,11 +65,10 @@ build CMakeFiles\DependencyProject.dir\DependencyProject.cpp.obj: CXX_COMPILER__
 #############################################
 # Link the executable DependencyProject.exe
 
-build DependencyProject.exe: CXX_EXECUTABLE_LINKER__DependencyProject_Debug CMakeFiles\DependencyProject.dir\DependencyProject.cpp.obj
+build DependencyProject.exe: CXX_EXECUTABLE_LINKER__DependencyProject_Debug CMakeFiles\DependencyProject.dir\DependencyProject.cpp.obj | C$:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\lib\AppLib\Release\AppLib.lib C$:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\lib\CoreLib\Release\CoreLib.lib C$:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\lib\MathLib\Release\MathLib.lib
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -MDd
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
-  LINK_LIBRARIES = AppLib.lib  CoreLib.lib  MathLib.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
-  LINK_PATH = -LIBPATH:C:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\AppLib\Release   -LIBPATH:C:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\CoreLib\Release   -LIBPATH:C:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\MathLib\Release
+  LINK_LIBRARIES = C:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\lib\AppLib\Release\AppLib.lib  C:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\lib\CoreLib\Release\CoreLib.lib  C:\TeamCity\buildAgent\work\b39e65bf02e262d3\build\lib\MathLib\Release\MathLib.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
   OBJECT_DIR = CMakeFiles\DependencyProject.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
